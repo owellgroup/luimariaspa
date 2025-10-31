@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Spa Brand Colors - Soft Rose Theme */
+    --background: 30 25% 98%;
+    --foreground: 240 60% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 60% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 60% 15%;
+
+    /* Primary - Dusty Rose */
+    --primary: 345 35% 75%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Navy/Dark Blue */
+    --secondary: 230 40% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted - Soft Cream */
+    --muted: 30 20% 95%;
+    --muted-foreground: 240 20% 45%;
+
+    /* Accent - Light Rose */
+    --accent: 345 45% 90%;
+    --accent-foreground: 240 60% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 345 25% 88%;
+    --input: 345 25% 88%;
+    --ring: 345 35% 75%;
+
+    --radius: 0.75rem;
+
+    /* Spa-specific tokens */
+    --spa-rose: 345 35% 75%;
+    --spa-navy: 230 40% 25%;
+    --spa-cream: 30 20% 95%;
+    --spa-light-rose: 345 45% 90%;
+    --spa-gold: 38 65% 60%;
+
+    /* Gradients */
+    --gradient-rose: linear-gradient(135deg, hsl(345 45% 85%), hsl(345 35% 75%));
+    --gradient-cream: linear-gradient(180deg, hsl(30 25% 98%), hsl(30 20% 95%));
+    --gradient-elegant: linear-gradient(135deg, hsl(345 35% 75% / 0.1), hsl(230 40% 25% / 0.05));
+
+    /* Shadows */
+    --shadow-soft: 0 2px 20px hsl(345 35% 75% / 0.15);
+    --shadow-elegant: 0 4px 30px hsl(345 35% 75% / 0.2);
+    --shadow-glow: 0 0 40px hsl(345 35% 75% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-gentle: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .dark {
+    --background: 230 40% 10%;
+    --foreground: 30 25% 95%;
+
+    --card: 230 35% 15%;
+    --card-foreground: 30 25% 95%;
+
+    --popover: 230 35% 15%;
+    --popover-foreground: 30 25% 95%;
+
+    --primary: 345 35% 75%;
+    --primary-foreground: 240 60% 15%;
+
+    --secondary: 230 30% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 230 30% 20%;
+    --muted-foreground: 30 15% 70%;
+
+    --accent: 345 35% 35%;
+    --accent-foreground: 30 25% 95%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 230 30% 25%;
+    --input: 230 30% 25%;
+    --ring: 345 35% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
